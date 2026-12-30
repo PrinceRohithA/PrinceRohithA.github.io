@@ -284,7 +284,6 @@ button:focus-visible {
 .eyebrow,
 .section-kicker,
 .meta,
-.chip,
 .role-dates,
 .card-tag {
   font-family: var(--mono);
@@ -439,37 +438,6 @@ button:focus-visible {
   border-color: rgba(200, 245, 66, 0.28);
 }
 
-.band {
-  display: flex;
-  gap: 32px;
-  overflow: hidden;
-  padding: 16px 0;
-  border-block: 1px solid rgba(243, 238, 228, 0.1);
-  background: var(--night-2);
-  color: var(--paper);
-}
-
-.band-track {
-  display: flex;
-  gap: 32px;
-  min-width: max-content;
-  animation: marquee 28s linear infinite;
-}
-
-.band b {
-  color: var(--signal);
-  font-weight: 600;
-}
-
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
 .section {
   padding: calc(var(--header) + 32px) 28px 88px;
   background: var(--paper);
@@ -552,33 +520,6 @@ button:focus-visible {
   color: var(--ink-soft);
 }
 
-.project ul,
-.role ul {
-  margin: 0;
-  padding-left: 18px;
-  color: var(--ink-soft);
-}
-
-.project li + li,
-.role li + li {
-  margin-top: 8px;
-}
-
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.chip {
-  padding: 6px 10px;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.45);
-  color: var(--ink-soft);
-}
-
 .ecosystem {
   display: grid;
   gap: 12px;
@@ -646,23 +587,6 @@ button:focus-visible {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.skills-grid {
-  display: grid;
-  gap: 16px;
-}
-
-.skill-card {
-  padding: 22px;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: #fffdf8;
-}
-
-.skill-card h3 {
-  margin: 0 0 14px;
-  font-size: 15px;
 }
 
 .split {
@@ -790,10 +714,6 @@ button:focus-visible {
     grid-column: 1 / -1;
   }
 
-  .skills-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
   .ecosystem {
     grid-template-columns: 1fr 1fr;
   }
@@ -837,7 +757,6 @@ button:focus-visible {
   }
 
   .reveal,
-  .band-track,
   .live-dot,
   .btn {
     animation: none !important;
